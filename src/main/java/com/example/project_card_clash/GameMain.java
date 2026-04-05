@@ -125,7 +125,6 @@ public class GameMain {
                     System.out.println("Winner: " + p1.getName() + "!");
                 }
                 game_running = false;
-                break;
             }else {
                 turn++;
             }
@@ -134,8 +133,5 @@ public class GameMain {
         }
         scan.close();
     }
-
-
-
 
 }
