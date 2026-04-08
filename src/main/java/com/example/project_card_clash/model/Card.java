@@ -6,10 +6,15 @@ public class Card {
     private int attack;
     private int defense;
     private int life;
+    private CardType type;
 
     //Getters
     public String getName() {
         return name;
+    }
+
+    public CardType getType() {
+        return type;
     }
 
     public int getAttack() {
@@ -29,6 +34,10 @@ public class Card {
         this.name = name;
     }
 
+    public void setType(CardType type) {
+        this.type = type;
+    }
+
     public void setAttack(int attack) {
         this.attack = attack;
     }
@@ -41,8 +50,9 @@ public class Card {
         this.life = life;
     }
 
-    public Card(String name, int attack, int defense, int life) {
+    public Card(String name, CardType type, int attack, int defense, int life) {
         this.name = name;
+        this.type = type;
         this.attack = attack;
         this.defense = defense;
         this.life = life;
